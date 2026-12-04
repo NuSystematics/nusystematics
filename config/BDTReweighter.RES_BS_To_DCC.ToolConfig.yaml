@@ -34,7 +34,7 @@ BDTReweighter_RES_BS_to_DCC_ToolConfig:
   reweighters:
     - name: RES_BS_to_DCC
       # TODO Store the file in nusyst_data
-      json_path: /pnfs/icarus/persistent/users/jskim/Generators/NEUT/6.2.1/BDTTraining/FlatFlux_WithEmiss10MeV_numu_Ar40_NEUT_RS_to_NEUT_DCC_bdtreweighter.json
+      json_path: ${NUSYST_DATA_DIR}/BDTReweightTrainingOutputs/RESReweights/FlatFlux_WithEmiss10MeV_numu_Ar40_GENIE_BS_to_NEUT_DCC_bdtreweighter.json
       variables: [Enu, Q2, W_nuc_rest, preFSI_CosThAdler, preFSI_PhiAdler]
       selection: ["IsCC == 1", "ProbePDG == 14", "NeutMode == 11", "Enu >= 0.32", "Enu < 10"]
       scale_factor: 1.2551300648763175
