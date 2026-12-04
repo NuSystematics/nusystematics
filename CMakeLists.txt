@@ -5,7 +5,7 @@ find_program(CMAKE_CXX_COMPILER NAMES $ENV{CXX} g++ PATHS ENV PATH NO_DEFAULT_PA
 
 set(CMAKE_CXX_STANDARD 17)
 
-project(nusystematics VERSION 02.00.06 LANGUAGES CXX)
+project(nusystematics VERSION 03.00.00 LANGUAGES CXX)
 
 #Changes default install path to be a subdirectory of the build dir.
 #Can set build dir at configure time with -DCMAKE_INSTALL_PREFIX=/install/path
@@ -36,7 +36,7 @@ find_package(yaml-cpp REQUIRED)
 find_package(Boost REQUIRED COMPONENTS json)
 CPMFindPackage(
     NAME systematicstools
-    GIT_TAG feature/YAML
+    GIT_TAG v03_00_00
     GITHUB_REPOSITORY NuSystematics/systematicstools
 )
 
