@@ -23,7 +23,7 @@ BDTReweighter_ValenciaExc2p2h_ToolConfig:
   tool_type: BDTReweighter
   instance_name: ValenciaExc2p2h
   dial_name: ValenciaExc2p2h
-  ValenciaExc2p2h_variation_descriptor: "[0.0, 0.25, 0.5, 0.75, 1.0]"
+  ValenciaExc2p2h_variation_descriptor: "[0.0, 1.0]"
   reweighters:
     - name: Valencia2p2h_pp
       json_path: $NUSYST_DATA_DIR/BDTReweightTrainingOutputs/ValenciaExc2p2hReweighter/ICARUS_BNB_numu_C12_SuSAv2_to_ValenciaExclusive_2p2h_pp_bdtreweighter.json
