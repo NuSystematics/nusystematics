@@ -3,10 +3,18 @@
 # (gen2 SBND production, sbndcode v10_14_02_11_01, GENIE v3_06_02_sbn4).
 #
 # Derived from nusystematics release/sbn3 (== v02_00_09_sbn) fcl/Ar23+_knobs.ToolConfig.fcl.
-# AR25 differs from AR23 only in CC-QE:
+# AR25 vs AR23 (GENIE ModelConfiguration):
 #   - Ar40 nuclear model: LocalFGM/SpectralFunctionLikeWithCorrelation -> SpectralFunc/ApproxElements
 #   - QEL-CC xsec:        NievesQELCCPXSec/ZExp (RPA on)          -> NievesQELCCPXSec/ZExpNoRPA
-# MEC (SuSAv2), RES, DIS, COH and FSI (hA2018) are identical, so those knobs are unchanged.
+# The nuclear model is global: FermiMover (RES/DIS/...), MECGenerator (2p2h pair) and hA2018
+# (cascade partners) also sample nucleon momentum/removal energy from the SF. Cross sections:
+# only CCQE changes (Ar40 numu splines: RES/DIS/COH/MEC/NC identical; CCQE +7% @0.5 GeV,
+# -8% @1-2 GeV). Hence:
+#   - CCQE: model switches re-based on AR25 (below).
+#   - RES/DIS/MEC/FSI rate knobs: models unchanged, so the knobs are unchanged.
+#   - Non-QE initial-state (SF vs LFG removal energy/Fermi motion) is NOT a weight here: it is
+#     covered by the analysis-level removal-energy shift (paper Sec. III B, all channels),
+#     which must be re-centred on the SF CV.
 #
 # Changes w.r.t. Ar23+:
 #   * LFGToSF  -> SFToLFG : baseline AR25, target AR23 (inverse model switch)
