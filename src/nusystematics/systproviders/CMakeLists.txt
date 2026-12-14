@@ -19,6 +19,8 @@ SET(SYSTP_IMPLFILES
   QEInterference_tool.cc
   MECq0q3InterpWeighting_tool.cc
   ValenciaExc2p2hReweighter_tool.cc
+  ArgonSFWeighter_tool.cc
+  RESTemplateReweight_tool.cc
   )
 
 if(GENIEReWeight_ENABLED)
@@ -51,6 +53,8 @@ SET(SYSTP_HDRFILES
   CCQEXSecCorr_tool.hh
   MECq0q3InterpWeighting_tool.hh
   ValenciaExc2p2hReweighter_tool.hh
+  ArgonSFWeighter_tool.hh
+  RESTemplateReweight_tool.hh
 )
 
 if(GENIEReWeight_ENABLED)

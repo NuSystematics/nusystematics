@@ -22,6 +22,7 @@ SET(RSPC_HDRFILES
   FSIReweightCalculatorMult.hh
   PionAbsResponseCalculator.hh 
   QEInterferenceResponseCalculator.hh
+  ArgonSpectralFunctionModel.hh
   MECq0q3ResponseCalc.hh
 )
 
