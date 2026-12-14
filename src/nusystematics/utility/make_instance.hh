@@ -25,6 +25,8 @@
 #include "nusystematics/systproviders/PionAbsWeighter_tool.hh"
 #include "nusystematics/systproviders/MECq0q3InterpWeighting_tool.hh"
 #include "nusystematics/systproviders/ValenciaExc2p2hReweighter_tool.hh"
+#include "nusystematics/systproviders/ArgonSFWeighter_tool.hh"
+#include "nusystematics/systproviders/RESTemplateReweight_tool.hh"
 
 #include "fhiclcpp/ParameterSet.h"
 
@@ -76,6 +78,10 @@ make_instance(fhicl::ParameterSet const &paramset) {
     return std::make_unique<WSReweight>(paramset);
   } else if (tool_type == "PionAbsWeighter"){
     return std::make_unique<PionAbsWeighter>(paramset);
+  } else if (tool_type == "ArgonSFWeighter") {
+    return std::make_unique<ArgonSFWeighter>(paramset);
+  } else if (tool_type == "RESTemplateReweight") {
+    return std::make_unique<RESTemplateReweight>(paramset);
   } else if (tool_type == "QEInterference") {
     return std::make_unique<QEInterference>(paramset);
   } else if (tool_type == "CCQEXSecCorr") {
