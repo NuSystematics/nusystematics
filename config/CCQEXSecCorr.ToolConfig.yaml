@@ -1,5 +1,5 @@
 CCQEXSecCorr_Tool_Config:
-  CCQEXSecCorr_central_value: 1
+  CCQEXSecCorr_variation_descriptor: "[1]"
   CCQEXSecCorr_input_manifest:
     DataBaseDir: $NUSYST_DATA_DIR/QEFix
     file_pattern: "reweight_data_v3_04_02a_to_v3_06_02_sbn2_CCQE_%FLAVOR%_%ENERGY%GeV_flat.root"
