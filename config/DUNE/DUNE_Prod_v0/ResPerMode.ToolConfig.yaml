@@ -1,0 +1,7 @@
+# - Res, for each mode
+# Using GENIE's MaRES and MvRES, but applying separately for each Resonance mode
+ResIso_ToolConfig:
+  alldial_variation_descriptor: (-3,3,1)
+  instance_name: DUNE_v0
+  tool_type: ResIso
+  verbosity_level: 0

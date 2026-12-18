@@ -1,0 +1,21 @@
+# - CCQE, Assuming CV is already correct to MINERvA FA, LFG-to-HF
+CCQETemplateHF_ToolConfig:
+  CCQETemplateReweight_input_manifest:
+    ENuBoundary: 1
+    RWMode: q3q0
+    input_file: ${NUSYST_DATA_DIR}/CCQEReweight/CCQEReweight_templates_all_tunes.root
+    baseline_tune: AR23_20i_01_000
+    target_tune: G21_12a_00_000
+  instance_name: DUNE_v0_LFGToHF
+  q0_bin_edges: [0.0, 0.05, 0.10, 0.20, 0.7, 10.0]
+  q0bin0_central_value: 0
+  q0bin0_variation_descriptor: "[-3, -2, -1, 0, 1, 2, 3]"
+  q0bin1_central_value: 0
+  q0bin1_variation_descriptor: "[-3, -2, -1, 0, 1, 2, 3]"
+  q0bin2_central_value: 0
+  q0bin2_variation_descriptor: "[-3, -2, -1, 0, 1, 2, 3]"
+  q0bin3_central_value: 0
+  q0bin3_variation_descriptor: "[-3, -2, -1, 0, 1, 2, 3]"
+  q0bin4_central_value: 0
+  q0bin4_variation_descriptor: "[-3, -2, -1, 0, 1, 2, 3]"
+  tool_type: CCQETemplateReweight

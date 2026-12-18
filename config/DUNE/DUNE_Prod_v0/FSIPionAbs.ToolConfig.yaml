@@ -1,0 +1,9 @@
+# - FSI PionAbs
+PionAbsProvider_ToolConfig:
+  PionAbs_input_manifest:
+    input_file: ""
+    inputs: []
+  QuasiDeuteronFraction_variation_descriptor: "[-3, -2, -1, 0, 1, 2, 3]"
+  instance_name: DUNE_v0
+  tool_type: PionAbsWeighter
+  verbosity_level: 0

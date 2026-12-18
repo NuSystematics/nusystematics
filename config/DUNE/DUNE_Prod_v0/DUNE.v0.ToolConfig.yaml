@@ -1,0 +1,32 @@
+includes:
+  - GENIE.ToolConfig.yaml
+  - ZExpPCADeut.ToolConfig.yaml
+  - CCQEBugfix.ToolConfig.yaml
+  - CCQEInteference.ToolConfig.yaml
+  - CCQEHFtoCRPA.ToolConfig.yaml
+  - CCQELFGtoHF.ToolConfig.yaml
+  - CCQELFGtoSF.ToolConfig.yaml
+  - MECSuSAv2toValenciaInclusive.ToolConfig.yaml
+  - MECSuSAv2toMartini.ToolConfig.yaml
+  - BDTReweighter.SuSAv2Incl2p2h_To_ValenciaExcl2p2h.ToolConfig.yaml
+  - BDTReweighter.RES_BS_To_DCC.ToolConfig.yaml
+  - ResPerMode.ToolConfig.yaml
+  - FSIPionAbs.ToolConfig.yaml
+  - GroundStateWS.ToolConfig.yaml
+  
+syst_providers: 
+  - GENIE_ToolConfig
+  - zexpansion_weighter_ToolConfig
+  - CCQEXSecCorr_ToolConfig
+  - QEInterference_ToolConfig
+  - CCQETemplateSF_ToolConfig
+  - CCQETemplateHF_ToolConfig
+  - CCQETemplateCRPA_ToolConfig
+  - SuSAv2ToValencia_MECInterp_q0binned_ToolConfig
+  - SuSAv2ToMartini_MECInterp_q0binned_ToolConfig
+  - BDTReweighter_ValenciaExc2p2h_ToolConfig
+  - BDTReweighter_RES_BS_to_DCC_ToolConfig
+  - ResIso_ToolConfig
+  - PionAbsProvider_ToolConfig
+  - WSReweight_ToolConfig
+

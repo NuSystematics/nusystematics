@@ -1,0 +1,9 @@
+# CCQE, Z-exp, PCA (deuterium)
+zexpansion_weighter_ToolConfig:
+  b1_variation_descriptor: (-3,3,1)
+  b2_variation_descriptor: (-3,3,1)
+  b3_variation_descriptor: (-3,3,1)
+  b4_variation_descriptor: (-3,3,1)
+  instance_name: DUNE_v0
+  tool_type: ZExpPCAWeighter
+  verbosity_level: 0

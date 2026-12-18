@@ -1,0 +1,818 @@
+generated_systematic_provider_configuration:
+  GENIEReWeight_DUNE_v0:
+    ZExpA1CCQE:
+      prettyName: ZExpA1CCQE
+      systParamId: 0
+      centralParamValue: 0
+      oneSigmaShifts: [-0.14, 0.14]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    ZExpA2CCQE:
+      prettyName: ZExpA2CCQE
+      systParamId: 1
+      centralParamValue: 0
+      oneSigmaShifts: [-0.67, 0.67]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    ZExpA3CCQE:
+      prettyName: ZExpA3CCQE
+      systParamId: 2
+      centralParamValue: 0
+      oneSigmaShifts: [-1, 1]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    ZExpA4CCQE:
+      prettyName: ZExpA4CCQE
+      systParamId: 3
+      centralParamValue: 0
+      oneSigmaShifts: [-0.75, 0.75]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    VecFFCCQEshape:
+      prettyName: VecFFCCQEshape
+      systParamId: 4
+      centralParamValue: 0
+      paramVariations: [0, 1]
+    RPA_CCQE:
+      prettyName: RPA_CCQE
+      systParamId: 5
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    CoulombCCQE:
+      prettyName: CoulombCCQE
+      systParamId: 6
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NormCCMEC:
+      prettyName: NormCCMEC
+      systParamId: 7
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NormNCMEC:
+      prettyName: NormNCMEC
+      systParamId: 8
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    DecayAngMEC:
+      prettyName: DecayAngMEC
+      systParamId: 9
+      centralParamValue: 0
+      paramVariations: [0, 1]
+    MaNCEL:
+      prettyName: MaNCEL
+      systParamId: 10
+      centralParamValue: 0
+      oneSigmaShifts: [-0.25, 0.25]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    EtaNCEL:
+      prettyName: EtaNCEL
+      systParamId: 11
+      centralParamValue: 0
+      oneSigmaShifts: [-0.3, 0.3]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaCCRES:
+      prettyName: MaCCRES
+      systParamId: 12
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvCCRES:
+      prettyName: MvCCRES
+      systParamId: 13
+      centralParamValue: 0
+      oneSigmaShifts: [-0.1, 0.1]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaNCRES:
+      prettyName: MaNCRES
+      systParamId: 14
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvNCRES:
+      prettyName: MvNCRES
+      systParamId: 15
+      centralParamValue: 0
+      oneSigmaShifts: [-0.1, 0.1]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvpCC1pi:
+      prettyName: NonRESBGvpCC1pi
+      systParamId: 16
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvpCC2pi:
+      prettyName: NonRESBGvpCC2pi
+      systParamId: 17
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvpNC1pi:
+      prettyName: NonRESBGvpNC1pi
+      systParamId: 18
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvpNC2pi:
+      prettyName: NonRESBGvpNC2pi
+      systParamId: 19
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvnCC1pi:
+      prettyName: NonRESBGvnCC1pi
+      systParamId: 20
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvnCC2pi:
+      prettyName: NonRESBGvnCC2pi
+      systParamId: 21
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvnNC1pi:
+      prettyName: NonRESBGvnNC1pi
+      systParamId: 22
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvnNC2pi:
+      prettyName: NonRESBGvnNC2pi
+      systParamId: 23
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarpCC1pi:
+      prettyName: NonRESBGvbarpCC1pi
+      systParamId: 24
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarpCC2pi:
+      prettyName: NonRESBGvbarpCC2pi
+      systParamId: 25
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarpNC1pi:
+      prettyName: NonRESBGvbarpNC1pi
+      systParamId: 26
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarpNC2pi:
+      prettyName: NonRESBGvbarpNC2pi
+      systParamId: 27
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarnCC1pi:
+      prettyName: NonRESBGvbarnCC1pi
+      systParamId: 28
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarnCC2pi:
+      prettyName: NonRESBGvbarnCC2pi
+      systParamId: 29
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarnNC1pi:
+      prettyName: NonRESBGvbarnNC1pi
+      systParamId: 30
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NonRESBGvbarnNC2pi:
+      prettyName: NonRESBGvbarnNC2pi
+      systParamId: 31
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    RDecBR1gamma:
+      prettyName: RDecBR1gamma
+      systParamId: 32
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    RDecBR1eta:
+      prettyName: RDecBR1eta
+      systParamId: 33
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    Theta_Delta2Npi:
+      prettyName: Theta_Delta2Npi
+      systParamId: 34
+      centralParamValue: 0
+      paramVariations: [0, 1]
+    ThetaDelta2NRad:
+      prettyName: ThetaDelta2NRad
+      systParamId: 35
+      centralParamValue: 0
+      paramVariations: [0, 1]
+    NormCCCOH:
+      prettyName: NormCCCOH
+      systParamId: 36
+      centralParamValue: 0
+      oneSigmaShifts: [-1, 1]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    NormNCCOH:
+      prettyName: NormNCCOH
+      systParamId: 37
+      centralParamValue: 0
+      oneSigmaShifts: [-1, 1]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    AhtBY:
+      prettyName: AhtBY
+      systParamId: 38
+      centralParamValue: 0
+      oneSigmaShifts: [-0.25, 0.25]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    BhtBY:
+      prettyName: BhtBY
+      systParamId: 39
+      centralParamValue: 0
+      oneSigmaShifts: [-0.25, 0.25]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    CV1uBY:
+      prettyName: CV1uBY
+      systParamId: 40
+      centralParamValue: 0
+      oneSigmaShifts: [-0.3, 0.3]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    CV2uBY:
+      prettyName: CV2uBY
+      systParamId: 41
+      centralParamValue: 0
+      oneSigmaShifts: [-0.4, 0.4]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MFP_pi:
+      prettyName: MFP_pi
+      systParamId: 42
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrCEx_pi:
+      prettyName: FrCEx_pi
+      systParamId: 43
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrInel_pi:
+      prettyName: FrInel_pi
+      systParamId: 44
+      centralParamValue: 0
+      oneSigmaShifts: [-0.4, 0.4]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrAbs_pi:
+      prettyName: FrAbs_pi
+      systParamId: 45
+      centralParamValue: 0
+      oneSigmaShifts: [-0.3, 0.3]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrPiProd_pi:
+      prettyName: FrPiProd_pi
+      systParamId: 46
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MFP_N:
+      prettyName: MFP_N
+      systParamId: 47
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrCEx_N:
+      prettyName: FrCEx_N
+      systParamId: 48
+      centralParamValue: 0
+      oneSigmaShifts: [-0.5, 0.5]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrInel_N:
+      prettyName: FrInel_N
+      systParamId: 49
+      centralParamValue: 0
+      oneSigmaShifts: [-0.4, 0.4]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrAbs_N:
+      prettyName: FrAbs_N
+      systParamId: 50
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    FrPiProd_N:
+      prettyName: FrPiProd_N
+      systParamId: 51
+      centralParamValue: 0
+      oneSigmaShifts: [-0.2, 0.2]
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [ZExpA1CCQE, ZExpA2CCQE, ZExpA3CCQE, ZExpA4CCQE, VecFFCCQEshape, RPA_CCQE, CoulombCCQE, NormCCMEC, NormNCMEC, DecayAngMEC, MaNCEL, EtaNCEL, MaCCRES, MvCCRES, MaNCRES, MvNCRES, NonRESBGvpCC1pi, NonRESBGvpCC2pi, NonRESBGvpNC1pi, NonRESBGvpNC2pi, NonRESBGvnCC1pi, NonRESBGvnCC2pi, NonRESBGvnNC1pi, NonRESBGvnNC2pi, NonRESBGvbarpCC1pi, NonRESBGvbarpCC2pi, NonRESBGvbarpNC1pi, NonRESBGvbarpNC2pi, NonRESBGvbarnCC1pi, NonRESBGvbarnCC2pi, NonRESBGvbarnNC1pi, NonRESBGvbarnNC2pi, RDecBR1gamma, RDecBR1eta, Theta_Delta2Npi, ThetaDelta2NRad, NormCCCOH, NormNCCOH, AhtBY, BhtBY, CV1uBY, CV2uBY, MFP_pi, FrCEx_pi, FrInel_pi, FrAbs_pi, FrPiProd_pi, MFP_N, FrCEx_N, FrInel_N, FrAbs_N, FrPiProd_N]
+    tool_type: GENIEReWeight
+    instance_name: DUNE_v0
+    tool_options:
+      ignore_parameter_dependence: true
+      UseFullHERG: true
+      genie_tune_name: ${GENIE_XSEC_TUNE}
+      evgen_list_name: ""
+      fill_valid_tree: false
+      MaCCQEIsShapeOnly: false
+      AxFFCCQEDipoleToZExp: true
+      CCRESIsShapeOnly: false
+      NCRESIsShapeOnly: false
+      DISBYIsShapeOnly: false
+  ZExpPCAWeighter_DUNE_v0:
+    b1:
+      prettyName: b1
+      systParamId: 52
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    b2:
+      prettyName: b2
+      systParamId: 53
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    b3:
+      prettyName: b3
+      systParamId: 54
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    b4:
+      prettyName: b4
+      systParamId: 55
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [b1, b2, b3, b4]
+    tool_type: ZExpPCAWeighter
+    instance_name: DUNE_v0
+    tool_options:
+      verbosity_level: 0
+  CCQEXSecCorr_DUNE_v0:
+    CCQEXSecCorr:
+      prettyName: CCQEXSecCorr
+      systParamId: 56
+      isCorrection: true
+      paramVariations: [1]
+    parameter_headers: [CCQEXSecCorr]
+    tool_type: CCQEXSecCorr
+    instance_name: DUNE_v0
+    tool_options:
+      CCQEXSecCorr_input_manifest:
+        DataBaseDir: $NUSYST_DATA_DIR/QEFix
+        EdgeClamp: true
+        EnergyGrid: [0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00, 1.05, 1.10, 1.15, 1.20, 1.25, 1.30, 1.35, 1.40, 1.45, 1.50, 1.55, 1.60, 1.65, 1.70, 1.75, 1.80, 1.85, 1.90, 1.95, 2.00, 2.05, 2.10, 2.15, 2.20, 2.25, 2.30, 2.35, 2.40, 2.45, 2.50, 2.55, 2.60, 2.65, 2.70, 2.75, 2.80, 2.85, 2.90, 2.95, 3.00]
+        EnuMax: 3.00
+        EnuMin: 0.20
+        EnuSnapTol: 0.005
+        UseNearestBin: true
+        WeightLimits: [1E-3, 1E3]
+        file_pattern: reweight_data_v3_04_02a_to_v3_06_02_sbn2_CCQE_%FLAVOR%_%ENERGY%GeV_flat.root
+        histogram_name: h_weights_map
+      fill_valid_tree: false
+  QEInterference_DUNE_v0:
+    QEIntf_dial_0:
+      prettyName: QEIntf_dial_0
+      systParamId: 57
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    QEIntf_dial_1:
+      prettyName: QEIntf_dial_1
+      systParamId: 58
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    QEIntf_dial_2:
+      prettyName: QEIntf_dial_2
+      systParamId: 59
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    QEIntf_dial_3:
+      prettyName: QEIntf_dial_3
+      systParamId: 60
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    QEIntf_dial_4:
+      prettyName: QEIntf_dial_4
+      systParamId: 61
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    QEIntf_dial_5:
+      prettyName: QEIntf_dial_5
+      systParamId: 62
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [QEIntf_dial_0, QEIntf_dial_1, QEIntf_dial_2, QEIntf_dial_3, QEIntf_dial_4, QEIntf_dial_5]
+    tool_type: QEInterference
+    instance_name: DUNE_v0
+    tool_options:
+      q0_bin_edges: [0, 0.25, 0.5, 0.75, 1, 2, 3]
+      QEInterference_input_manifest:
+        input_file: ${NUSYST_DATA_DIR}/QEInterference/ACHILLES_weights.root
+        inputs: [{input_enu_bins: numu_cc_enu_bins, input_hist: numu_cc_weights, input_q0_bins: numu_cc_q0_bins, input_q3_bins: numu_cc_q3_bins, name: numu_cc}, {input_enu_bins: nue_cc_enu_bins, input_hist: nue_cc_weights, input_q0_bins: nue_cc_q0_bins, input_q3_bins: nue_cc_q3_bins, name: nue_cc}, {input_enu_bins: numu_nc_enu_bins, input_hist: numu_nc_weights, input_q0_bins: numu_nc_q0_bins, input_q3_bins: numu_nc_q3_bins, name: numu_nc}, {input_enu_bins: nue_nc_enu_bins, input_hist: nue_nc_weights, input_q0_bins: nue_nc_q0_bins, input_q3_bins: nue_nc_q3_bins, name: nue_nc}]
+      verbosity_level: 0
+  CCQETemplateReweight_DUNE_v0_LFGToSF:
+    q0bin0:
+      prettyName: q0bin0
+      systParamId: 63
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin1:
+      prettyName: q0bin1
+      systParamId: 64
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin2:
+      prettyName: q0bin2
+      systParamId: 65
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin3:
+      prettyName: q0bin3
+      systParamId: 66
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin4:
+      prettyName: q0bin4
+      systParamId: 67
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [q0bin0, q0bin1, q0bin2, q0bin3, q0bin4]
+    tool_type: CCQETemplateReweight
+    instance_name: DUNE_v0_LFGToSF
+    tool_options:
+      q0_bin_edges: [0, 0.05, 0.1, 0.2, 0.7, 10]
+      CCQETemplateReweight_input_manifest:
+        ENuBoundary: 1
+        RWMode: q3q0
+        input_file: ${NUSYST_DATA_DIR}/CCQEReweight/CCQEReweight_templates_all_tunes.root
+        baseline_tune: AR23_20i_01_000
+        target_tune: AR25_20i_01_000
+      verbosity_level: 0
+      fill_valid_tree: false
+  CCQETemplateReweight_DUNE_v0_LFGToHF:
+    q0bin0:
+      prettyName: q0bin0
+      systParamId: 68
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin1:
+      prettyName: q0bin1
+      systParamId: 69
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin2:
+      prettyName: q0bin2
+      systParamId: 70
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin3:
+      prettyName: q0bin3
+      systParamId: 71
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin4:
+      prettyName: q0bin4
+      systParamId: 72
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [q0bin0, q0bin1, q0bin2, q0bin3, q0bin4]
+    tool_type: CCQETemplateReweight
+    instance_name: DUNE_v0_LFGToHF
+    tool_options:
+      q0_bin_edges: [0, 0.05, 0.1, 0.2, 0.7, 10]
+      CCQETemplateReweight_input_manifest:
+        ENuBoundary: 1
+        RWMode: q3q0
+        input_file: ${NUSYST_DATA_DIR}/CCQEReweight/CCQEReweight_templates_all_tunes.root
+        baseline_tune: AR23_20i_01_000
+        target_tune: G21_12a_00_000
+      verbosity_level: 0
+      fill_valid_tree: false
+  CCQETemplateReweight_DUNE_v0_HFToCRPA:
+    q0bin0:
+      prettyName: q0bin0
+      systParamId: 73
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin1:
+      prettyName: q0bin1
+      systParamId: 74
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin2:
+      prettyName: q0bin2
+      systParamId: 75
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin3:
+      prettyName: q0bin3
+      systParamId: 76
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    q0bin4:
+      prettyName: q0bin4
+      systParamId: 77
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [q0bin0, q0bin1, q0bin2, q0bin3, q0bin4]
+    tool_type: CCQETemplateReweight
+    instance_name: DUNE_v0_HFToCRPA
+    tool_options:
+      q0_bin_edges: [0, 0.05, 0.1, 0.2, 0.7, 10]
+      CCQETemplateReweight_input_manifest:
+        ENuBoundary: 1
+        RWMode: q3q0
+        input_file: ${NUSYST_DATA_DIR}/CCQEReweight/CCQEReweight_templates_all_tunes.root
+        baseline_tune: G21_12a_00_000
+        target_tune: G21_13a_00_000
+      verbosity_level: 0
+      fill_valid_tree: false
+  MECq0q3InterpWeighting_DUNE_v0_SuSAToValIncl:
+    MECResponse_q0bin0:
+      prettyName: MECResponse_q0bin0
+      systParamId: 78
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MECResponse_q0bin1:
+      prettyName: MECResponse_q0bin1
+      systParamId: 79
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MECResponse_q0bin2:
+      prettyName: MECResponse_q0bin2
+      systParamId: 80
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MECResponse_q0bin3:
+      prettyName: MECResponse_q0bin3
+      systParamId: 81
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [MECResponse_q0bin0, MECResponse_q0bin1, MECResponse_q0bin2, MECResponse_q0bin3]
+    tool_type: MECq0q3InterpWeighting
+    instance_name: DUNE_v0_SuSAToValIncl
+    tool_options:
+      MECResponse_input_manifest:
+        EdgeClamp: true
+        EnuMax: 3.0
+        EnuMin: 0.20
+        EnuSnapTol: 0.005
+        Flavors: [numu, numubar, nue, nuebar]
+        Model: valencia
+        OutOfRangeWeight: 0.0
+        Q0ApplyMax: 1.2
+        Q0ApplyMin: 0.0
+        Q0Bins: [0.0, 0.2, 0.4, 0.6, 10.0]
+        Q3ApplyMax: 1.2
+        Q3ApplyMin: 0.0
+        UseNearestBin: false
+        WeightLimits: [1E-3, 1E3]
+        WeightMapFile3D: ${NUSYST_DATA_DIR}/CCMEC_template/ccmec_weight_maps_3d_q0_q3_Enu_all_flavors_valencia_martini.root
+  MECq0q3InterpWeighting_DUNE_v0_SuSAToMar:
+    MECResponse_q0bin0:
+      prettyName: MECResponse_q0bin0
+      systParamId: 82
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MECResponse_q0bin1:
+      prettyName: MECResponse_q0bin1
+      systParamId: 83
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MECResponse_q0bin2:
+      prettyName: MECResponse_q0bin2
+      systParamId: 84
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MECResponse_q0bin3:
+      prettyName: MECResponse_q0bin3
+      systParamId: 85
+      centralParamValue: 0
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [MECResponse_q0bin0, MECResponse_q0bin1, MECResponse_q0bin2, MECResponse_q0bin3]
+    tool_type: MECq0q3InterpWeighting
+    instance_name: DUNE_v0_SuSAToMar
+    tool_options:
+      MECResponse_input_manifest:
+        EdgeClamp: true
+        EnuMax: 3.0
+        EnuMin: 0.20
+        EnuSnapTol: 0.005
+        Flavors: [numu, numubar, nue, nuebar]
+        Model: martini
+        OutOfRangeWeight: 0.0
+        Q0ApplyMax: 0.995
+        Q0ApplyMin: 0.0
+        Q0Bins: [0.0, 0.2, 0.4, 0.6, 10.0]
+        Q3ApplyMax: 2.0
+        Q3ApplyMin: 0.0
+        UseNearestBin: false
+        WeightLimits: [1E-3, 1E3]
+        WeightMapFile3D: ${NUSYST_DATA_DIR}/CCMEC_template/ccmec_weight_maps_3d_q0_q3_Enu_all_flavors_valencia_martini.root
+  BDTReweighter_DUNE_v0_MEC_SuSAToValExc:
+    ValenciaExc2p2h:
+      prettyName: ValenciaExc2p2h
+      systParamId: 86
+      paramVariations: [0, 1]
+    parameter_headers: [ValenciaExc2p2h]
+    tool_type: BDTReweighter
+    instance_name: DUNE_v0_MEC_SuSAToValExc
+    tool_options:
+      dial_name: ValenciaExc2p2h
+      reweighters: [{name: Valencia2p2h_pp, json_path: $NUSYST_DATA_DIR/BDTReweightTrainingOutputs/ValenciaExc2p2hReweighter/ICARUS_BNB_numu_C12_SuSAv2_to_ValenciaExclusive_2p2h_pp_bdtreweighter.json, variables: [MEC_RP_N1_px, MEC_RP_N1_py, MEC_RP_N1_pz, MEC_RP_N2_px, MEC_RP_N2_py, MEC_RP_N2_pz, MEC_RP_Lep_py, MEC_RP_Lep_pz], selection: [IsCC == 1, IsMEC == 1, ProbePDG == 14, MECFSClusterPDG == 2000000202], scale_factor: 2.4642}, {name: Valencia2p2h_pn, json_path: $NUSYST_DATA_DIR/BDTReweightTrainingOutputs/ValenciaExc2p2hReweighter/ICARUS_BNB_numu_C12_SuSAv2_to_ValenciaExclusive_2p2h_pn_bdtreweighter.json, variables: [MEC_RP_N1_px, MEC_RP_N1_py, MEC_RP_N1_pz, MEC_RP_N2_px, MEC_RP_N2_py, MEC_RP_N2_pz, MEC_RP_Lep_py, MEC_RP_Lep_pz], selection: [IsCC == 1, IsMEC == 1, ProbePDG == 14, MECFSClusterPDG == 2000000201], scale_factor: 1.6863}]
+  BDTReweighter_DUNE_v0_RES_BS_to_DCC:
+    RES_BS_to_DCC:
+      prettyName: RES_BS_to_DCC
+      systParamId: 87
+      paramVariations: [0, 1]
+    parameter_headers: [RES_BS_to_DCC]
+    tool_type: BDTReweighter
+    instance_name: DUNE_v0_RES_BS_to_DCC
+    tool_options:
+      dial_name: RES_BS_to_DCC
+      reweighters: [{name: RES_BS_to_DCC, json_path: "${NUSYST_DATA_DIR}/BDTReweightTrainingOutputs/RESReweights/FlatFlux_WithEmiss10MeV_numu_Ar40_GENIE_BS_to_NEUT_DCC_bdtreweighter.json", variables: [Enu, Q2, W_nuc_rest, preFSI_CosThAdler, preFSI_PhiAdler], selection: [IsCC == 1, ProbePDG == 14, NeutMode == 11, Enu >= 0.32, Enu < 10], scale_factor: 1.2551300648763175}]
+  ResIso_DUNE_v0:
+    MaRes_ResCode0:
+      prettyName: MaRes_ResCode0
+      systParamId: 88
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode0:
+      prettyName: MvRes_ResCode0
+      systParamId: 89
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode1:
+      prettyName: MaRes_ResCode1
+      systParamId: 90
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode1:
+      prettyName: MvRes_ResCode1
+      systParamId: 91
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode2:
+      prettyName: MaRes_ResCode2
+      systParamId: 92
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode2:
+      prettyName: MvRes_ResCode2
+      systParamId: 93
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode3:
+      prettyName: MaRes_ResCode3
+      systParamId: 94
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode3:
+      prettyName: MvRes_ResCode3
+      systParamId: 95
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode4:
+      prettyName: MaRes_ResCode4
+      systParamId: 96
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode4:
+      prettyName: MvRes_ResCode4
+      systParamId: 97
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode5:
+      prettyName: MaRes_ResCode5
+      systParamId: 98
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode5:
+      prettyName: MvRes_ResCode5
+      systParamId: 99
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode6:
+      prettyName: MaRes_ResCode6
+      systParamId: 100
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode6:
+      prettyName: MvRes_ResCode6
+      systParamId: 101
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode7:
+      prettyName: MaRes_ResCode7
+      systParamId: 102
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode7:
+      prettyName: MvRes_ResCode7
+      systParamId: 103
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode8:
+      prettyName: MaRes_ResCode8
+      systParamId: 104
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode8:
+      prettyName: MvRes_ResCode8
+      systParamId: 105
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode9:
+      prettyName: MaRes_ResCode9
+      systParamId: 106
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode9:
+      prettyName: MvRes_ResCode9
+      systParamId: 107
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode10:
+      prettyName: MaRes_ResCode10
+      systParamId: 108
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode10:
+      prettyName: MvRes_ResCode10
+      systParamId: 109
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode11:
+      prettyName: MaRes_ResCode11
+      systParamId: 110
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode11:
+      prettyName: MvRes_ResCode11
+      systParamId: 111
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode12:
+      prettyName: MaRes_ResCode12
+      systParamId: 112
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode12:
+      prettyName: MvRes_ResCode12
+      systParamId: 113
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode13:
+      prettyName: MaRes_ResCode13
+      systParamId: 114
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode13:
+      prettyName: MvRes_ResCode13
+      systParamId: 115
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode14:
+      prettyName: MaRes_ResCode14
+      systParamId: 116
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode14:
+      prettyName: MvRes_ResCode14
+      systParamId: 117
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode15:
+      prettyName: MaRes_ResCode15
+      systParamId: 118
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode15:
+      prettyName: MvRes_ResCode15
+      systParamId: 119
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode16:
+      prettyName: MaRes_ResCode16
+      systParamId: 120
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode16:
+      prettyName: MvRes_ResCode16
+      systParamId: 121
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MaRes_ResCode17:
+      prettyName: MaRes_ResCode17
+      systParamId: 122
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    MvRes_ResCode17:
+      prettyName: MvRes_ResCode17
+      systParamId: 123
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [MaRes_ResCode0, MvRes_ResCode0, MaRes_ResCode1, MvRes_ResCode1, MaRes_ResCode2, MvRes_ResCode2, MaRes_ResCode3, MvRes_ResCode3, MaRes_ResCode4, MvRes_ResCode4, MaRes_ResCode5, MvRes_ResCode5, MaRes_ResCode6, MvRes_ResCode6, MaRes_ResCode7, MvRes_ResCode7, MaRes_ResCode8, MvRes_ResCode8, MaRes_ResCode9, MvRes_ResCode9, MaRes_ResCode10, MvRes_ResCode10, MaRes_ResCode11, MvRes_ResCode11, MaRes_ResCode12, MvRes_ResCode12, MaRes_ResCode13, MvRes_ResCode13, MaRes_ResCode14, MvRes_ResCode14, MaRes_ResCode15, MvRes_ResCode15, MaRes_ResCode16, MvRes_ResCode16, MaRes_ResCode17, MvRes_ResCode17]
+    tool_type: ResIso
+    instance_name: DUNE_v0
+    tool_options:
+      verbosity_level: 0
+  PionAbsWeighter_DUNE_v0:
+    QuasiDeuteronFraction:
+      prettyName: QuasiDeuteronFraction
+      systParamId: 124
+      paramVariations: [-3, -2, -1, 0, 1, 2, 3]
+    parameter_headers: [QuasiDeuteronFraction]
+    tool_type: PionAbsWeighter
+    instance_name: DUNE_v0
+    tool_options:
+      PionAbs_input_manifest:
+        input_file: ""
+        inputs: []
+      verbosity_level: 0
+  WSReweight_DUNE_v0:
+    nucleus_radius:
+      prettyName: nucleus_radius
+      systParamId: 125
+      unitsAreNatural: true
+      centralParamValue: 3.53
+      paramVariations: [2.5, 3, 3.53, 4, 4.5]
+    surface_thickness:
+      prettyName: surface_thickness
+      systParamId: 126
+      unitsAreNatural: true
+      centralParamValue: 0.54
+      paramVariations: [0.45, 0.5, 0.54, 0.59, 0.64]
+    parameter_headers: [nucleus_radius, surface_thickness]
+    tool_type: WSReweight
+    instance_name: DUNE_v0
+    tool_options:
+      estimate_emiss: false
+  syst_providers:
+    - GENIEReWeight_DUNE_v0
+    - ZExpPCAWeighter_DUNE_v0
+    - CCQEXSecCorr_DUNE_v0
+    - QEInterference_DUNE_v0
+    - CCQETemplateReweight_DUNE_v0_LFGToSF
+    - CCQETemplateReweight_DUNE_v0_LFGToHF
+    - CCQETemplateReweight_DUNE_v0_HFToCRPA
+    - MECq0q3InterpWeighting_DUNE_v0_SuSAToValIncl
+    - MECq0q3InterpWeighting_DUNE_v0_SuSAToMar
+    - BDTReweighter_DUNE_v0_MEC_SuSAToValExc
+    - BDTReweighter_DUNE_v0_RES_BS_to_DCC
+    - ResIso_DUNE_v0
+    - PionAbsWeighter_DUNE_v0
+    - WSReweight_DUNE_v0
